@@ -1,6 +1,13 @@
-# KeatHong GuardHouse
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="KeatHong GuardHouse" width="100%">
+</p>
 
-[![CI](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
+<p align="center">
+  <a href="https://github.com/40SAR-Data-Team/KeatHongGuardHouse/actions/workflows/ci.yml"><img src="https://github.com/40SAR-Data-Team/KeatHongGuardHouse/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://codecov.io/gh/40SAR-Data-Team/KeatHongGuardHouse"><img src="https://codecov.io/gh/40SAR-Data-Team/KeatHongGuardHouse/graph/badge.svg" alt="Coverage"></a>
+</p>
+
+# KeatHong GuardHouse
 
 A Telegram Mini App that helps people in Keat Hong Camp find each other fast. You can split a food order, share a ride, get a game going, or anything else. Groups are short-lived and open right inside Telegram. There's nothing to install and no sign-up.
 
